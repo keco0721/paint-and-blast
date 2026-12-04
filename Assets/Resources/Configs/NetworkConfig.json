@@ -1,0 +1,57 @@
+{
+  "version": "0.1.0",
+  "connection": {
+    "maxPlayers": 8,
+    "connectionTimeoutSeconds": 10.0,
+    "steamAppId": 480,
+    "useSteamTransport": true,
+    "allowOfflinePractice": true,
+    "offlinePracticeBotCount": 2,
+    "autoStartHostOnSolo": true
+  },
+  "bandwidth": {
+    "weaponPixelBytes": 1024,
+    "maxWeaponUploadBytesPerSecond": 2048,
+    "floorTileBytes": 2,
+    "maxFloorEraseTilesPerSecond": 32,
+    "syncVarsUpdateRateHz": 10,
+    "interpolationDelayMs": 100,
+    "maxExtrapolationMs": 150
+  },
+  "validation": {
+    "requirePixelArrayLength": 1024,
+    "maxPixelValue": 6,
+    "minValidPixels": 5,
+    "recalcStatsOnServer": true,
+    "serverAuthoritativeDamage": true,
+    "serverAuthoritativeKnockback": true,
+    "rejectOversizedRpc": true,
+    "maxRpcPayloadBytes": 4096,
+    "maxPixelsPerSecondServerCheck": 400,
+    "maxFireRatePerSecond": 12,
+    "minFireIntervalSeconds": 0.05
+  },
+  "streamerMode": {
+    "enabled": false,
+    "hideRemoteWeapons": true,
+    "hideRemoteNames": true,
+    "censorColorHex": "#808080",
+    "censorBlockSize": { "x": 0.12, "y": 0.12, "z": 0.45 },
+    "localOnlyNoNetworkTraffic": true
+  },
+  "timing": {
+    "serverTickHz": 30,
+    "clientInterpolationHz": 60,
+    "weaponReconstructionTimeoutMs": 3000,
+    "matchStateTimeoutSeconds": 120,
+    "disconnectGraceSeconds": 5,
+    "phaseTransitionBufferSeconds": 1.0
+  },
+  "antiCheat": {
+    "maxDamagePerSecond": 220.0,
+    "maxRecoilImpulsePerSecond": 60.0,
+    "maxKnockbackSpeed": 25.0,
+    "clampPositionOutOfArena": true,
+    "arenaHalfExtents": { "x": 40.0, "y": 12.0, "z": 40.0 }
+  }
+}

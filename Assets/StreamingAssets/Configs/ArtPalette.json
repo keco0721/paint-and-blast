@@ -1,0 +1,159 @@
+{
+  "version": "0.1.0",
+  "note": "全局美术色板（美术总监唯一口径）。6 种颜料主色必须与 PaintsConfig.json 的 hexColor 逐字一致；所有 AI 生成资产（概念图 / 贴花 / 图标 / 3D 道具 / 角色素体）一律从本表取色，禁止临时起意的新色。",
+  "core": {
+    "inkPrimary": "#1A1A1A",
+    "inkSecondary": "#4A4A4E",
+    "inkTertiary": "#8C8C93",
+    "paperBase": "#FFFFFF",
+    "paperWarm": "#F7F4EC",
+    "paperShade": "#E8E3D6",
+    "paperGrid": "#D9D2C2",
+    "outlineWidthPx": 6,
+    "outlineWidthUiPx": 4,
+    "cornerRadiusUiPx": 10
+  },
+  "paints": [
+    {
+      "id": 1,
+      "key": "crimson_blast",
+      "nameZh": "朱红·爆裂",
+      "hexColor": "#FF3B30",
+      "shadowHex": "#C22B23",
+      "highlightHex": "#FF6A61",
+      "promptToken": "vermilion crimson red"
+    },
+    {
+      "id": 2,
+      "key": "cobalt_slide",
+      "nameZh": "钴蓝·滑冰",
+      "hexColor": "#007AFF",
+      "shadowHex": "#1A6FCB",
+      "highlightHex": "#4FA3FF",
+      "promptToken": "cobalt electric blue"
+    },
+    {
+      "id": 3,
+      "key": "lemon_bounce",
+      "nameZh": "明黄·弹跳",
+      "hexColor": "#FFCC00",
+      "shadowHex": "#D69A00",
+      "highlightHex": "#FFE066",
+      "promptToken": "lemon yellow"
+    },
+    {
+      "id": 4,
+      "key": "acid_green",
+      "nameZh": "翠绿·腐蚀",
+      "hexColor": "#34C759",
+      "shadowHex": "#229944",
+      "highlightHex": "#7BE89A",
+      "promptToken": "acid lime green"
+    },
+    {
+      "id": 5,
+      "key": "charcoal_heavy",
+      "nameZh": "炭黑·重击",
+      "hexColor": "#2C2C2E",
+      "shadowHex": "#1A1A1C",
+      "highlightHex": "#55555A",
+      "promptToken": "charcoal black"
+    },
+    {
+      "id": 6,
+      "key": "eraser_white",
+      "nameZh": "纯白·橡皮擦",
+      "hexColor": "#F2F2F7",
+      "shadowHex": "#C9C9D4",
+      "highlightHex": "#FFFFFF",
+      "promptToken": "pure white eraser"
+    }
+  ],
+  "character": {
+    "skinLight": "#FFE6D2",
+    "skinShadow": "#F0C3A8",
+    "hairDark": "#2F2A33",
+    "hairBrown": "#8A5A3B",
+    "hairBlonde": "#F2C663",
+    "hairPink": "#FF9EC4",
+    "hairMint": "#9BE0C8",
+    "apronWhite": "#FBFBFD",
+    "apronShadow": "#D8D8E0",
+    "shoePrimary": "#3A3A40",
+    "shoeAccent": "#FFFFFF",
+    "proportion": "three-head-tall chibi, head-to-body ratio 1:2.6, large round head, tiny hands, short limbs",
+    "eyeStyle": "large glossy anime eyes, single upper lash line, hard-edged cel shadow on upper lid, small round highlight"
+  },
+  "ui": {
+    "hudInk": "#1A1A1A",
+    "hudPaper": "#FFFFFF",
+    "hudPaperTranslucent": "#F7F4EC",
+    "accentPrimary": "#FF3B30",
+    "accentSecondary": "#007AFF",
+    "accentTertiary": "#FFCC00",
+    "stateSafe": "#34C759",
+    "stateDanger": "#FF3B30",
+    "stateFrozen": "#007AFF",
+    "stateCorroded": "#34C759",
+    "stateGhost": "#8C8C93",
+    "timerWarning": "#FFCC00",
+    "timerDanger": "#FF3B30",
+    "fontStyle": "rounded bold sans-serif comic, heavy weight, tight tracking"
+  },
+  "environment": {
+    "classroomWall": "#F2EFE6",
+    "classroomFloor": "#E3DCCB",
+    "easelWood": "#C89A63",
+    "easelWoodShadow": "#A5744A",
+    "deskWood": "#D9B98C",
+    "deskWoodShadow": "#B08E63",
+    "canvasPaper": "#FFFDF7",
+    "metalRail": "#B7BCC4",
+    "metalRailShadow": "#8B9099",
+    "lightingKey": "#FFF4E0",
+    "lightingFill": "#DDE7F5",
+    "ambient": "#F2F4F8"
+  },
+  "expressionAtlas": {
+    "layout": "2x2",
+    "resolution": 1024,
+    "cellSize": 512,
+    "uvAnchor": "face, centered, front-facing, symmetric, no rotation",
+    "slots": [
+      {
+        "index": 0,
+        "key": "normal",
+        "nameZh": "正常",
+        "desc": "calm confident half-smile, relaxed brows",
+        "promptToken": "calm confident smile, relaxed eyebrows"
+      },
+      {
+        "index": 1,
+        "key": "firing",
+        "nameZh": "咬牙开火",
+        "desc": "bared teeth, grit expression, eyes narrowed, forward lean",
+        "promptToken": "bared teeth grit determination, narrowed eyes, clenched jaw"
+      },
+      {
+        "index": 2,
+        "key": "hurt",
+        "nameZh": "惊恐受击",
+        "desc": "wide shocked eyes, open mouth, sweat drop, motion lines",
+        "promptToken": "panicked shock, wide open eyes, open mouth, sweat drop"
+      },
+      {
+        "index": 3,
+        "key": "eliminated",
+        "nameZh": "蚊香眼淘汰",
+        "desc": "spiral eyes, flat mouth, spiral swirl dizzy",
+        "promptToken": "spiral swirl dizzy eyes, blank flat mouth, knocked out"
+      }
+    ]
+  },
+  "styleAnchors": {
+    "shared": "bright sketch-paper white background, bold uniform black ink outline, flat cel shading with two-tone steps, high-saturation paint splatter accents, clean anime lineart, no gradients, no photorealism",
+    "nijiSuffix": "--ar 16:9 --style expressive --stylize 250 --no text, watermark, photorealistic, 3d render, gradient shading, blurry",
+    "comfyNegative": "text, watermark, signature, photorealistic, 3d render, gradient, soft airbrush shading, blurry, lowres, jpeg artifacts, extra fingers, cluttered background, muted desaturated colors",
+    "tripoSuffix": "single prop, centered, clean white background, no character, no human, no face, no rig, no armature, no skeleton, flat toon material, high contrast black outline, game asset, 4k"
+  }
+}

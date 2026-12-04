@@ -1,0 +1,48 @@
+{
+  "version": "0.5.0",
+  "player": {
+    "maxHealth": 100,
+    "moveSpeed": 5.2,
+    "jumpHeight": 1.05,
+    "mouseSensitivity": 2.0,
+    "pitchLimitDegrees": 89.0,
+    "gravityScale": 2.2,
+    "respawnDelaySeconds": 0.0,
+    "spectatorAfterDeath": true,
+    "damageTakenMultiplier": 1.0,
+    "falloffStartMeters": 42.0,
+    "falloffEndMeters": 85.0,
+    "falloffMinMultiplier": 0.6,
+    "headshotMultiplier": 2.0
+  },
+  "knockback": {
+    "selfRecoilScale": 0.9,
+    "selfRecoilToSpeed": 1.1,
+    "explosionKnockbackScale": 1.0,
+    "maxLaunchSpeed": 16.0,
+    "launchUpBias": 0.5,
+    "groundFriction": 11.0,
+    "iceFriction": 0.6,
+    "airFriction": 1.4
+  },
+  "paintEffects": {
+    "explosionDamageMultiplier": 1.0,
+    "explosionFalloffExponent": 1.0,
+    "corrosionTickIntervalSeconds": 0.5,
+    "iceSlowDurationSeconds": 2.5,
+    "bouncePadForce": 15.5,
+    "coverBlockLifetimeSeconds": 5.0,
+    "eraserTileLifetimeSeconds": 0.0,
+    "projectileMaxLifetimeSeconds": 5.0,
+    "projectileGravity": 3.0,
+    "projectileRadius": 0.08
+  },
+  "scoring": {
+    "killScore": 1,
+    "assistWindowSeconds": 5.0,
+    "assistScore": 0,
+    "roundWinScore": 1,
+    "comboBonusPerKill": 0.1,
+    "maxComboBonus": 0.5
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": "1.0.0",
+  "defaultModeId": "knockout_party",
+  "modes": [
+    {
+      "id": "knockout_party",
+      "displayName": "三环推人派对",
+      "subtitle": "标准缩圈 · 推人 +3 分",
+      "description": "5 分钟自由乱斗 · 6 色真地形 · 缩圈决战 · 击杀 +1 推落 +3",
+      "accentHex": "#FF3B30",
+      "sortOrder": 0,
+      "rules": {
+        "shrinkEnabled": true,
+        "initialSafeRadius": 120,
+        "knockbackScale": 1.0,
+        "explosionScale": 1.0,
+        "gravityMultiplier": 1.0,
+        "recoilMultiplier": 1.0,
+        "bouncePadMultiplier": 1.0,
+        "weaponScale": 1.0,
+        "scorePerKill": 1,
+        "scorePerPush": 3
+      }
+    },
+    {
+      "id": "lighthouse_king",
+      "displayName": "灯塔抢冠王",
+      "subtitle": "占中央灯塔每 2 秒 +2 分",
+      "description": "不缩致死圈 · 占领 28m 灯塔顶层 · 持续占点累积分数",
+      "accentHex": "#FFCC00",
+      "sortOrder": 1,
+      "rules": {
+        "shrinkEnabled": false,
+        "initialSafeRadius": 140,
+        "knockbackScale": 0.85,
+        "explosionScale": 0.9,
+        "gravityMultiplier": 1.0,
+        "recoilMultiplier": 1.0,
+        "bouncePadMultiplier": 1.0,
+        "weaponScale": 1.0,
+        "kingPlatformCenter": {"x": 0, "y": 14, "z": 0},
+        "kingPlatformRadius": 7,
+        "kingScoreInterval": 2.0,
+        "kingScorePerTick": 2
+      }
+    },
+    {
+      "id": "sky_rocket",
+      "displayName": "低重力飞人",
+      "subtitle": "重力 0.38x · 后坐力 1.5x",
+      "description": "跳得更高飞得更远 · 火箭跳手感拉满 · 空中躲子弹是必修课",
+      "accentHex": "#007AFF",
+      "sortOrder": 2,
+      "rules": {
+        "shrinkEnabled": true,
+        "initialSafeRadius": 120,
+        "knockbackScale": 1.3,
+        "explosionScale": 1.2,
+        "gravityMultiplier": 0.38,
+        "recoilMultiplier": 1.5,
+        "bouncePadMultiplier": 1.3,
+        "weaponScale": 1.0
+      }
+    },
+    {
+      "id": "giant_demolition",
+      "displayName": "巨物拆迁队",
+      "subtitle": "武器 2.4x · 爆炸击退 1.6x",
+      "description": "暴力美学 · 一枪炸飞半个地图 · 缩圈更快更狠",
+      "accentHex": "#34C759",
+      "sortOrder": 3,
+      "rules": {
+        "shrinkEnabled": true,
+        "initialSafeRadius": 120,
+        "knockbackScale": 1.6,
+        "explosionScale": 1.6,
+        "gravityMultiplier": 1.0,
+        "recoilMultiplier": 1.2,
+        "bouncePadMultiplier": 1.0,
+        "weaponScale": 2.4,
+        "shrinkSpeedMultiplier": 1.6
+      }
+    }
+  ]
+}

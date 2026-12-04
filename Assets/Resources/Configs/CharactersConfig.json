@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "defaultCharacterId": "mermaid_maid",
+  "characters": [
+    {
+      "id": "mermaid_maid",
+      "displayName": "大肥鱼",
+      "subtitle": "海蓝人鱼女仆",
+      "accentHex": "#5E649E",
+      "isGlb": true,
+      "glbResourcePath": "ChromaParty/Characters/PB_Char_MermaidMaid_v01",
+      "modelScale": 1.48,
+      "yOffset": 0.0,
+      "yawOffset": 0.0
+    },
+    {
+      "id": "claude",
+      "displayName": "克劳德",
+      "subtitle": "焦糖蝴蝶结少女",
+      "accentHex": "#CC6E38",
+      "isGlb": true,
+      "glbResourcePath": "ChromaParty/Characters/PB_Char_Claude_v01",
+      "modelScale": 1.48,
+      "yOffset": 0.0,
+      "yawOffset": 0.0
+    },
+    {
+      "id": "glm",
+      "displayName": "小智",
+      "subtitle": "墨韵斗笠侠女",
+      "accentHex": "#3A3840",
+      "isGlb": true,
+      "glbResourcePath": "ChromaParty/Characters/PB_Char_GLM_v01",
+      "modelScale": 1.48,
+      "yOffset": 0.0,
+      "yawOffset": 0.0
+    },
+    {
+      "id": "hakimi",
+      "displayName": "哈基咪",
+      "subtitle": "星芒紫猫娘",
+      "accentHex": "#9B7EDE",
+      "isGlb": true,
+      "glbResourcePath": "ChromaParty/Characters/PB_Char_Hakimi_v01",
+      "modelScale": 1.48,
+      "yOffset": 0.0,
+      "yawOffset": 0.0
+    },
+    {
+      "id": "default_mochi",
+      "displayName": "软萌团子",
+      "subtitle": "经典画室小团子",
+      "accentHex": "#FF5A7E",
+      "isGlb": false,
+      "glbResourcePath": "",
+      "modelScale": 1.0,
+      "yOffset": 0.0,
+      "yawOffset": 0.0
+    }
+  ]
+}

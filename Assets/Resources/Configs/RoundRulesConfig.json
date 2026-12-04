@@ -1,0 +1,128 @@
+{
+  "version": "0.1.0",
+  "match": {
+    "format": "BO9",
+    "winsToTakeMatch": 5,
+    "maxRounds": 9,
+    "minPlayersToStart": 2,
+    "maxPlayers": 8,
+    "roundWinnerRule": "LastAliveStanding",
+    "drawRule": "SuddenDeath"
+  },
+  "phases": [
+    { "id": 0, "key": "RuleSelect", "nameZh": "规则抽取", "durationSeconds": 5.0, "allowEarlyExit": false },
+    { "id": 1, "key": "Drawing", "nameZh": "灵魂画手", "durationSeconds": 15.0, "allowEarlyExit": true },
+    { "id": 2, "key": "Showcase", "nameZh": "亮剑登场", "durationSeconds": 3.0, "allowEarlyExit": false },
+    { "id": 3, "key": "Combat", "nameZh": "颜料大乱斗", "durationSeconds": 35.0, "allowEarlyExit": true },
+    { "id": 4, "key": "RoundEnd", "nameZh": "搞笑颁奖", "durationSeconds": 5.0, "allowEarlyExit": true },
+    { "id": 5, "key": "GalleryEnd", "nameZh": "美术馆颁奖", "durationSeconds": 10.0, "allowEarlyExit": true }
+  ],
+  "paintBudget": {
+    "basePixelsPerRound": 180,
+    "minPixelsPerRound": 90,
+    "maxPixelsPerRound": 600,
+    "pixelsPerPaintSecond": 20,
+    "eraserRefundRatio": 0.0
+  },
+  "catchUp": {
+    "enabled": true,
+    "roundsBehindThreshold": 2,
+    "extraPaintRatio": 0.5,
+    "extraDrawingSeconds": 5.0
+  },
+  "variants": [
+    {
+      "id": 0,
+      "key": "standard",
+      "nameZh": "常规创作",
+      "weight": 30,
+      "gravityScale": 1.0,
+      "recoilScale": 1.0,
+      "damageScale": 1.0,
+      "weaponScale": 1.0,
+      "canvasMode": "Normal",
+      "giftExchange": false,
+      "blindFlashSeconds": 0.0,
+      "oneStrokeLimit": 0
+    },
+    {
+      "id": 1,
+      "key": "gift_exchange",
+      "nameZh": "互赠礼物",
+      "weight": 12,
+      "gravityScale": 1.0,
+      "recoilScale": 1.0,
+      "damageScale": 1.0,
+      "weaponScale": 1.0,
+      "canvasMode": "Normal",
+      "giftExchange": true,
+      "blindFlashSeconds": 0.0,
+      "oneStrokeLimit": 0
+    },
+    {
+      "id": 2,
+      "key": "blind_drawing",
+      "nameZh": "熄灯盲画",
+      "weight": 14,
+      "gravityScale": 1.0,
+      "recoilScale": 1.0,
+      "damageScale": 1.0,
+      "weaponScale": 1.0,
+      "canvasMode": "Blind",
+      "giftExchange": false,
+      "blindFlashSeconds": 0.3,
+      "oneStrokeLimit": 0
+    },
+    {
+      "id": 3,
+      "key": "low_gravity",
+      "nameZh": "低重力画室",
+      "weight": 14,
+      "gravityScale": 0.25,
+      "recoilScale": 1.6,
+      "damageScale": 1.0,
+      "weaponScale": 1.0,
+      "canvasMode": "Normal",
+      "giftExchange": false,
+      "blindFlashSeconds": 0.0,
+      "oneStrokeLimit": 0
+    },
+    {
+      "id": 4,
+      "key": "giant_horror",
+      "nameZh": "巨物恐惧症",
+      "weight": 14,
+      "gravityScale": 1.0,
+      "recoilScale": 1.0,
+      "damageScale": 1.0,
+      "weaponScale": 3.0,
+      "canvasMode": "Normal",
+      "giftExchange": false,
+      "blindFlashSeconds": 0.0,
+      "oneStrokeLimit": 0
+    },
+    {
+      "id": 5,
+      "key": "one_stroke",
+      "nameZh": "一笔画大师",
+      "weight": 16,
+      "gravityScale": 1.0,
+      "recoilScale": 1.0,
+      "damageScale": 1.0,
+      "weaponScale": 1.0,
+      "canvasMode": "OneStroke",
+      "giftExchange": false,
+      "blindFlashSeconds": 0.0,
+      "oneStrokeLimit": 1
+    }
+  ],
+  "awards": [
+    { "id": 0, "key": "most_abstract_artist", "nameZh": "最抽象画家", "metric": "MinPixelsToKill", "compare": "Min" },
+    { "id": 1, "key": "newtons_nemesis", "nameZh": "牛顿宿敌", "metric": "MaxRecoilSelfKill", "compare": "Max" },
+    { "id": 2, "key": "tofu_architecture_master", "nameZh": "豆腐渣工程大师", "metric": "WeaponBreakCount", "compare": "Max" },
+    { "id": 3, "key": "fragile_master", "nameZh": "细长枪王", "metric": "MaxRange", "compare": "Max" },
+    { "id": 4, "key": "paint_flood", "nameZh": "颜料洪水", "metric": "MaxTotalDamage", "compare": "Max" },
+    { "id": 5, "key": "self_destruct_champion", "nameZh": "最先把自己炸飞奖", "metric": "FirstSelfKillTime", "compare": "Min" },
+    { "id": 6, "key": "floor_cleaner", "nameZh": "地板毁灭者", "metric": "FloorTilesDestroyed", "compare": "Max" }
+  ]
+}
