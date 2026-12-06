@@ -1,6 +1,6 @@
 # Paint & Blast（涂鸦爆破）
 
-> **本游戏 100% 由 [Trae](https://www.trae.cn/) 全程开发完成！**（100% Built with Trae）
+> **本游戏由 Trae 主力开发，Antigravity 参与架构审计、疑难定位与修复。**
 
 一款基于 **Unity 2022.3 LTS (URP)** 的 **3D 手绘体素造枪 × 颜料涂鸦派对射击游戏**，从架构设计、核心 C# 游戏逻辑、UI/HUD、体素武器生成与配件系统、骨骼动画驱动到 WebGL 构建流程，全部由 **Trae** 完成开发。
 
